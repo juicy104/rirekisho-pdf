@@ -1,0 +1,418 @@
+@page {
+  size: A4;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  background: #e7e7e7;
+}
+
+body {
+  color: #000;
+  font-family: "Noto Sans CJK JP", "Noto Sans JP", "Noto Sans Japanese", "Hiragino Kaku Gothic ProN", "Hiragino Sans",
+    Meiryo, sans-serif;
+}
+
+.document {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 32px 0;
+}
+
+.preview-is-checked {
+  display: inline-block;
+  width: 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.75);
+  border-radius: 50%;
+  text-align: center;
+}
+
+.doc-paper {
+  width: 794px;
+  height: 1123px;
+  margin: 0 auto;
+  padding: 68px;
+  overflow: hidden;
+  background: #fff;
+  color: #000;
+  font-family: "Noto Sans CJK JP", "Noto Sans JP", "Noto Sans Japanese", "Segoe UI Emoji", "Segoe UI Symbol",
+    "Apple Color Emoji", "Noto Color Emoji", "Noto Emoji", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  font-variant-numeric: proportional-nums;
+  font-feature-settings: "pnum" 1, "tnum" 0;
+  word-wrap: break-word;
+  break-after: page;
+  page-break-after: always;
+}
+
+.doc-paper:last-child {
+  break-after: auto;
+  page-break-after: auto;
+}
+
+.doc-paper pre {
+  margin: 0;
+  font: inherit;
+  font-family: "Noto Sans CJK JP", "Noto Sans JP", "Noto Sans Japanese", "Segoe UI Emoji", "Segoe UI Symbol",
+    "Apple Color Emoji", "Noto Color Emoji", "Noto Emoji", sans-serif;
+  font-weight: 400;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.doc-paper.preview {
+  min-height: 1123px;
+}
+
+.rirekisho .flex {
+  display: flex;
+  font-size: 14px;
+}
+
+.rirekisho-box1 {
+  width: 454px;
+  align-items: baseline;
+}
+
+.rirekisho-box1.full {
+  width: 100%;
+}
+
+.rirekisho-header {
+  display: flex;
+  align-items: baseline;
+}
+
+.rirekisho-header .title {
+  margin-right: auto;
+  font-size: 24px;
+  letter-spacing: 24px;
+  white-space: nowrap;
+}
+
+.rirekisho-header .date {
+  font-size: 12px;
+  letter-spacing: 0.1rem;
+  white-space: nowrap;
+}
+
+.rirekisho-header .date .year {
+  display: inline-block;
+  min-width: 38px;
+}
+
+.rirekisho-header .date .day,
+.rirekisho-header .date .month {
+  display: inline-block;
+  min-width: 19px;
+  margin-left: 8px;
+}
+
+.rirekisho-profile {
+  border: 2px solid rgba(0, 0, 0, 0.75);
+  border-bottom: none;
+}
+
+.rirekisho-profile .name,
+.rirekisho-profile .ruby {
+  align-items: center;
+}
+
+.rirekisho-profile .name .label,
+.rirekisho-profile .ruby .label,
+.contact-information-address .address .label,
+.contact-information-address .ruby .label {
+  width: 20mm;
+  padding-left: 2mm;
+  font-size: 12px;
+}
+
+.rirekisho-profile .ruby {
+  height: 23px;
+}
+
+.rirekisho-profile .name {
+  height: 68px;
+  border-top: 1px dotted #000;
+}
+
+.rirekisho-profile .name .input {
+  font-size: 21px;
+}
+
+.rirekisho-profile .etc {
+  height: 53px;
+  border-top: 1px solid #000;
+}
+
+.rirekisho-profile .etc .birthday {
+  flex: 5;
+  align-self: center;
+  padding-left: 8px;
+  text-align: right;
+  letter-spacing: 0.1rem;
+}
+
+.rirekisho-profile .etc .birthday .year {
+  display: inline-block;
+  min-width: 38px;
+}
+
+.rirekisho-profile .etc .birthday .age,
+.rirekisho-profile .etc .birthday .day,
+.rirekisho-profile .etc .birthday .month {
+  display: inline-block;
+  min-width: 19px;
+}
+
+.rirekisho-profile .etc .gender {
+  border-left: 1px solid #000;
+}
+
+.rirekisho-photo,
+.rirekisho-profile .etc .gender {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rirekisho-photo > div {
+  position: relative;
+  z-index: 1;
+  width: 113px;
+  height: 151px;
+  overflow: hidden;
+}
+
+.rirekisho-photo img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+
+.rirekisho-box2 {
+  border: 2px solid rgba(0, 0, 0, 0.75);
+}
+
+.contact-information {
+  line-height: 1.4;
+}
+
+.contact-information .label {
+  width: 25%;
+}
+
+.contact-information .input {
+  width: 75%;
+}
+
+.contact-information.contact-sub {
+  border-top: 1px solid #000;
+}
+
+.contact-information-address {
+  width: 70%;
+}
+
+.contact-information-address .ruby {
+  font-size: 12px;
+}
+
+.contact-information-address .address {
+  position: relative;
+  height: 57px;
+  border-top: 1px dotted #000;
+}
+
+.contact-information-address .address .postal-code {
+  font-size: 12px;
+}
+
+.contact-information-address .address .comment {
+  position: absolute;
+  top: 0;
+  right: 12px;
+  font-size: 12px;
+}
+
+.contact-information-etc {
+  width: 30%;
+  border-left: 1px solid #000;
+}
+
+.contact-information-etc .email .label,
+.contact-information-etc .tel .label {
+  width: 45px;
+  padding-left: 8px;
+  font-size: 12px;
+}
+
+.contact-information-etc .email {
+  flex-wrap: wrap;
+  word-wrap: break-word;
+  border-top: 1px solid #000;
+}
+
+.contact-information-etc .email .label {
+  width: 100%;
+}
+
+.contact-information-etc .email .input {
+  width: 100%;
+  padding-left: 8px;
+  font-size: 11px;
+}
+
+.rirekisho-table {
+  margin-top: 8px;
+}
+
+.rirekisho-table table {
+  width: 100%;
+  border: 2px solid rgba(0, 0, 0, 0.75);
+  border-collapse: collapse;
+}
+
+.rirekisho-table table tbody,
+.rirekisho-table table thead {
+  text-align: center;
+}
+
+.rirekisho-table table tbody tr,
+.rirekisho-table table thead tr {
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+.rirekisho-table table tbody th,
+.rirekisho-table table thead th {
+  width: 60px;
+  height: 26px;
+  padding: 4px 8px;
+  font-weight: 400;
+}
+
+.rirekisho-table table tbody td,
+.rirekisho-table table thead td {
+  height: 27px;
+  padding: 4px 8px;
+  border-left: 1px solid #000;
+  white-space: nowrap;
+}
+
+.rirekisho-table table tbody td:nth-child(2),
+.rirekisho-table table thead td:nth-child(2) {
+  width: 38px;
+  border-left: 1px dotted #000;
+}
+
+.rirekisho-table table tbody td:nth-child(3),
+.rirekisho-table table thead td:nth-child(3) {
+  max-width: 378px !important;
+  overflow: hidden;
+}
+
+.rirekisho-table table thead td,
+.rirekisho-table table thead th {
+  height: 19px;
+  font-size: 12px;
+}
+
+.rirekisho-table table tbody td:nth-child(3) {
+  text-align: left;
+}
+
+.rirekisho-table .end-of-content td {
+  text-align: right !important;
+}
+
+.rirekisho-history-1 {
+  margin-top: 8px;
+  margin-bottom: 26px;
+}
+
+.rirekisho-history-1 .education td,
+.rirekisho-history-1 .experience td,
+.rirekisho-history-2 .education td,
+.rirekisho-history-2 .experience td {
+  text-align: center !important;
+}
+
+.rirekisho-history-2 {
+  margin-top: 8px;
+}
+
+.rirekisho-pr,
+.rirekisho-skill {
+  margin-top: 8px;
+}
+
+.rirekisho-pr {
+  display: flex;
+  height: 208px;
+  border: 2px solid rgba(0, 0, 0, 0.75);
+}
+
+.rirekisho-pr .label,
+.rirekisho-hope .label {
+  width: auto;
+  padding-left: 0;
+  font-size: 12px;
+}
+
+.rirekisho-pr .rirekisho-jis-pr-reason {
+  width: 100%;
+  padding: 4px;
+}
+
+.rirekisho-pr .rirekisho-jis-pr-reason pre,
+.rirekisho-hope pre {
+  line-height: 1.7;
+}
+
+.rirekisho-hope {
+  height: 208px;
+  min-height: 189px;
+  margin-top: 8px;
+  padding: 4px;
+  border: 2px solid rgba(0, 0, 0, 0.75);
+}
+
+@media screen {
+  .doc-paper {
+    box-shadow: 0 10px 34px rgb(0 0 0 / 18%);
+  }
+}
+
+@media print {
+  html,
+  body,
+  #root {
+    background: #fff;
+  }
+
+  .document {
+    display: block;
+    padding: 0;
+  }
+
+  .doc-paper {
+    box-shadow: none;
+  }
+}

@@ -1,0 +1,56 @@
+# レイアウト確認用の架空の履歴書です。
+createdAt: "2026-12-05"
+name: "山田 みのり"
+kana: "やまだ みのり"
+birthDate: "1994-09-14"
+age: 32
+gender: "女"
+address: "〒000-0000 青波県風見市桟橋町1-2-3"
+addressKana: "あおなみけんかざみしさんばしちょう"
+phone: "000-0000-0000"
+email: "minori.yamada@example.com"
+contactAddress: "同上"
+contactAddressKana: ""
+contactPhone: "同上"
+contactEmail: "同上"
+
+education:
+  - year: 2010
+    month: 4
+    text: "青波県立風見高等学校 普通科 入学"
+  - year: 2013
+    month: 3
+    text: "青波県立風見高等学校 普通科 卒業"
+  - year: 2013
+    month: 4
+    text: "風見文化大学 人文学部 文化資源学科 入学"
+  - year: 2017
+    month: 3
+    text: "風見文化大学 人文学部 文化資源学科 卒業"
+
+workExperience:
+  - year: 2017
+    month: 4
+    text: "風見郷土資料館 入職"
+  - text: "収蔵資料の整理、台帳の更新、来館者対応を担当"
+  - year: 2021
+    month: 3
+    text: "風見郷土資料館 退職"
+  - year: 2021
+    month: 4
+    text: "合同会社しおまち展示企画 入社"
+  - text: "企画展の進行管理、展示解説の編集、ワークショップの運営を担当"
+  - text: "現在に至る"
+
+licenses:
+  - year: 2017
+    month: 3
+    text: "学芸員資格 取得"
+  - year: 2023
+    month: 2
+    text: "日商簿記検定3級 合格"
+
+motivation: |-
+  地域の資料を身近に感じてもらえる展示を作りたいと考え、応募しました。
+  資料の整理と企画展の運営で培った経験を生かし、初めて来館する方にも伝わる解説や体験企画づくりに取り組みたいです。
+requests: "勤務条件は貴館の規定に従います。"

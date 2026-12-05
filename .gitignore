@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.playwright/
+.DS_Store
+npm-debug.log*
+
+# 個人情報を含むローカルファイル
+/.private/
+source/*.local.yaml
+source/*.private.yaml
+source/*copy*.yaml

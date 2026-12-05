@@ -1,0 +1,29 @@
+{
+  "name": "rirekisho-pdf",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsx scripts/build.ts",
+    "pdf": "tsx scripts/build.ts --pdf",
+    "build:pdf": "npm run pdf",
+    "clean": "rm -rf dist",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "playwright": "^1.50.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tsx": "^4.19.2",
+    "vite": "^6.3.5"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
+    "typescript": "^5.7.0"
+  }
+}
